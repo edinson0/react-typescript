@@ -1,103 +1,246 @@
-import Image from "next/image";
 
-export default function Home() {
+
+//import {ComponentPropsWithoutRef, useState, useRef} from "react";
+
+/*type color = "red" | "blue" | "green" | "white" | "black" | "yellow" | "gray";
+
+type ButtonProps = {
+  text: string;
+  subtitle?: string;
+  color?: color;
+  backgroundColor?: color;
+};
+*/
+
+/*type ButtonProps = {
+  padding: ["top", "right"?, "bottom"?, "left"?];
+};*/
+
+/*type ButtonProps = {
+  style: React.CSSProperties;
+};*/
+
+/*function Button({style}: ButtonProps) {
+
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <button style={style}>
+      Click me
+    </button>
+  );
+}*/
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
-        </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+/*const Button = ({ text }: ButtonProps) => {
+  return <button>{text}</button>;
+};*/
+
+/*const Button: React.FC<ButtonProps> = ({ text }) => {
+  return (
+    <button>
+      {text}
+    </button>
+  );
+}*/
+
+
+/*function page() {
+  return (
+    <div>
+      <Button style={{ 
+        backgroundColor: "gold", 
+        color: "black", 
+        fontSize: "20px",
+        padding: "10px 20px",
+        border: "none",
+        borderRadius: "5px",
+        cursor: "pointer"
+      }}
+       />
     </div>
   );
+}*/
+
+
+/*type ButtonProps = {
+  onClick: (text: string) => void;
+};
+
+function Button({ onClick }: ButtonProps) {
+  return (
+    <button onClick={() => onClick("Button clicked!")}>
+      Click me
+    </button>
+  );
 }
+
+function page() {
+  return (
+    <div>
+      <Button onClick={() => alert("Is working")} />
+    </div>
+  );
+}*/
+
+/*type ButtonProps = {
+  setCount: Dispatch<SetStateAction<number>>;
+};
+
+function Button({setCount}: ButtonProps) {
+
+  return (
+    <button onClick={() => setCount(10)}>
+      Click me
+    </button>
+  );
+}
+
+function Page() {
+
+  const [count, setCount] = useState(0);
+
+  return (
+    <div>
+      <h1>{count}</h1>
+      <Button setCount={setCount} />
+    </div>
+  );
+}*/
+
+/*type Props = ComponentPropsWithoutRef<"button"> 
+
+type ButtonProps = Props &{
+  dark?: boolean;
+  variant?: "primary" | "secondary";
+};*/
+
+/*type  ButtonProps = ComponentPropsWithoutRef<"button"> & {
+  dark?: boolean;
+  variant?: "primary" | "secondary";
+  //children: boolean | React.ReactNode | React.ReactNode[];
+}*/
+
+/*interface Props extends ComponentPropsWithoutRef<"button"> {
+  dark?: boolean;
+  variant?: "primary" | "secondary";
+  //children: boolean | React.ReactNode | React.ReactNode[];
+}
+
+interface ButtonProps extends Props {
+  url: string;
+}
+
+function Button({dark, variant, children, url, ...rest}: ButtonProps) {
+  return (
+    <button {...rest} data-url={url} className={`${dark ? 'dark' : ''} ${variant || 'primary'}`}>
+      {children || "Button"}
+    </button>
+  )
+}*/
+
+ /*const handleClick = (e: React.MouseEvent<HTMLButtonElement>) => {
+    console.log("Button clicked!", e);
+  }*/
+
+/*type ButtonProps = ComponentPropsWithoutRef<"button"> & {
+};
+
+type User = {
+  name: string;
+  age: number;
+  email: string;
+  password: string;
+}
+
+type UserWithoutPassword = Omit<User, "password">;
+
+type UpdateUser = Partial<User>;
+
+type UserPublicData = Pick<User, "name" | "age" | "email">;
+
+type OptionalUserWithOutPassword = Partial<UserWithoutPassword>;
+
+type Status = "active" | "inactive" | "pending";
+
+type AllowedStatus = Exclude<Status, "pending">;
+
+function Button() {
+  const [user , setUser] = useState<User|null>(null);
+  const myButton = useRef<HTMLButtonElement | null>(null);
+
+  console.log(user?.name);
+  console.log(user?.age);
+
+  function sendData() {
+    const user: UserWithoutPassword = {
+      name: "John Doe",
+      age: 30,
+      email: "john.doe@example.com"
+    };
+    return;
+  }
+
+  function updateUser(user: UpdateUser) {
+
+  }
+}*/
+
+/*"use client";
+
+type User = {
+  name: string;
+  age: number;
+}
+
+let user: unknown = {
+  name: "John Doe",
+  age: 30,
+}
+*/
+
+
+"use client";
+
+import React from 'react'
+
+function identity<T>(value: T) {
+  return value
+}
+
+function getFirstElement<T>(arr: T[]): T | undefined {
+  return arr[0];
+}
+
+interface Box<T> {
+  content: T;
+}
+
+const box1: Box<string> = { content: "Hello" };
+const box2: Box<number> = { content: 123 };
+const box3: Box<boolean> = { content: true };
+
+type ApiResponse<T> = {
+  status: number;
+  data: T;
+};
+
+const response1: ApiResponse<{name: string; age: number} > = { 
+  status: 200, 
+  data: {name: "John Doe", age: 30} 
+};
+const response2: ApiResponse<number[]> = { status: 200, data: [1, 2, 3] };
+
+const response3: ApiResponse<string> = { status: 404, data: "Not Found" };
+
+function Page() {
+
+  identity<string>("Hello, World!");
+  identity<number>(42);
+  identity<boolean>(true);
+
+  return (
+    <div>
+
+    </div>
+  )
+}
+
+export default Page
